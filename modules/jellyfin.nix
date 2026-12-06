@@ -3,6 +3,6 @@
 {
   services.jellyfin = {
     enable = true;
-    openFirewall = true; # Port 8096
+    openFirewall = true;
   };
 }

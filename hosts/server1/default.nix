@@ -9,7 +9,7 @@
     ../../modules/nvim.nix
     ../../modules/shell.nix
     ../../modules/jellyfin.nix
-    #../../modules/nextcloud.nix
+    ../../modules/nextcloud.nix
     ../../modules/tailscale.nix
 
     ../../system/nix.nix
