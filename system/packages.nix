@@ -22,5 +22,6 @@
     yazi
     tmux
     lm_sensors
+    smartmontools
   ];
 }

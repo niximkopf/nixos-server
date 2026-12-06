@@ -8,12 +8,15 @@
     enableCompletion          = true;
 
     shellAliases = {
-      ls      = "eza --icons";
+      ls      = "eza --icons -l";
+      la      = "eza -la --icons -l";
       cat     = "bat";
       cd      = "z";
+
       rebuild = "sudo nixos-rebuild switch --flake ~/.nixos";
-      update  = "sudo nix flake update --flake ~/.nixos";
+      update  = "nix flake update";
       cleanup = "sudo nix-collect-garbage -d";
+
       gs      = "git status";
       gp      = "git push";
       gl      = "git pull";

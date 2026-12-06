@@ -10,7 +10,7 @@
     ../../modules/shell.nix
     ../../modules/jellyfin.nix
     #../../modules/nextcloud.nix
-    #../../modules/tailscale.nix
+    ../../modules/tailscale.nix
 
     ../../system/nix.nix
     ../../system/packages.nix
