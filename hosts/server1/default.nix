@@ -17,6 +17,8 @@
     ../../system/timezone.nix
     ../../system/user.nix
     ../../system/mount.nix
+
+    ../../modules/docker/aniworld.nix
   ];
 
   networking = {

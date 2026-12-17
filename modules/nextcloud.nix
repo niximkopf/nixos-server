@@ -14,7 +14,7 @@
     };
 
     settings.trusted_domains = [
-      "100.96.206.34"
+      "100.107.17.57"
       "tail9a49a3.ts.net"
     ];
   };
